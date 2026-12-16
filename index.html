@@ -604,7 +604,7 @@ ytRender();
 
 /* ================= DOWNLOADS ================= */
 var IA_BASE='https://archive.org/download/dragfactor-archive/';
-var IA_MISSING={'DragFactor_v2.3b.rar':1,'DragFactor_v1.5_FULL.rar':1,'1967-68_Chevrolet_Camaro_Template_Pack.zip':1,'1968_HK_Monaro_Template_Pack.zip':1,'2006_BF_Falcon_DoorSlammer_Template_Pack.zip':1,'Jethros Outlaws.rar':1,'Jethros Outlaws.exe':1};
+var IA_MISSING={'DragFactor_v2.3b.rar':1,'DragFactor_v1.5_FULL.rar':1,'1967-68_Chevrolet_Camaro_Template_Pack.zip':1,'1968_HK_Monaro_Template_Pack.zip':1,'Jethros Outlaws.rar':1,'Jethros Outlaws.exe':1};
 function dlBtn(name){
   if(IA_MISSING[name])return '<button class="dl-btn" disabled title="Still uploading to the Internet Archive">⬆ Uploading…</button>';
   var file=(name==='legal256.bmp')?'legal256.bmp.zip':name;
