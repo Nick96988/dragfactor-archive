@@ -598,7 +598,7 @@ function membersRender(){
   var show=list.slice(0,fbState.shown);
   $('#fb-feed').innerHTML='<div class="mem-roles">'+roleCard('Admins',MEMBERS.admins)+roleCard('Moderators',MEMBERS.mods)+'</div>'
     +'<div class="fb-card" style="margin-bottom:14px"><h2>Members snapshot — December 18, 2026</h2>'
-    +'<p style="color:#65676B;font-size:14px;line-height:1.55;margin:0">Facebook showed <b>'+fmtNum(MEMBERS.shown)+'</b> members; <b>'+fmtNum(MEMBERS.captured)+'</b> rendered in the member list and are named below. The remaining <b>'+fmtNum(MEMBERS.gap)+'</b> are accounts Facebook does not render (unavailable or hidden) — a named gap in the record, not a missed batch.</p></div>'
+    +'<p style="color:#65676B;font-size:14px;line-height:1.55;margin:0">Facebook showed <b>'+fmtNum(MEMBERS.shown)+'</b> members; <b>'+fmtNum(MEMBERS.captured)+'</b> rendered in the member list and are named below. The remaining <b>'+fmtNum(MEMBERS.gap)+'</b> are accounts Facebook does not render (unavailable or hidden), plus one name absent from the source record — a named gap in the record, not a missed batch.</p></div>'
     +'<div class="mem-list">'+show.map(function(m){
       return '<div class="mem-row">'+avatar(m[0],34)+'<span>'+esc(m[0])+'</span><span class="mi">'+esc(m[1])+'</span></div>';}).join('')+'</div>'
     +(list.length===0?'<div class="fb-card" style="text-align:center;padding:36px 16px"><h2>No members match</h2></div>':'');
